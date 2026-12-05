@@ -3,8 +3,7 @@
 
 Name: Sridhar Deeksha
 
-Module Group: [Your Module Group]
-
+Module Group: L1
 ## Project Title
 CampusConnect - Student Event Management System
 
@@ -15,6 +14,29 @@ CampusConnect is a web application that allows students to browse and register f
 2. View all campus events.
 3. Search events by category.
 4. View event details by ID.
-5. Update existing event details.
-6. Delete an event.
-7. Register a student for an event.
+## Project Title
+
+CampusConnect - Student Event Management System
+
+CampusConnect is a web application designed to help students find and register for campus events. It also allows event organizers to create, view, update and delete events.
+
+## Key Features
+
+1. Add Event - Organizers can create new campus events with details such as name, description, category, location, date and time.
+
+2. View All Events - Students can view all available campus events.
+
+3. Search Events by Category - Students can search for events based on categories such as Sports, Technology and Arts.
+
+4. View Event by ID - Users can retrieve the details of a specific event.
+
+5. Update Event - Organizers can update existing event information.
+
+6. Delete Event - Organizers can remove events from the system.
+
+7. Register for Event - Students can register for campus events.
+
+### Additional Features
+
+- Add Student - Add student details to the database.
+- View Registrations - View event registrations together with student and event information.
