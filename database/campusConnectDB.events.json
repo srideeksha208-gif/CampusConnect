@@ -1,0 +1,52 @@
+[{
+  "_id": {
+    "$oid": "693300000000000000000101"
+  },
+  "name": "Campus Sports Day",
+  "description": "A day of sports activities for students.",
+  "category": "Sports",
+  "location": "School Sports Hall",
+  "start": {
+    "date": "15/01/2027",
+    "time": "09:00"
+  },
+  "end": {
+    "date": "15/01/2027",
+    "time": "16:00"
+  }
+},
+{
+  "_id": {
+    "$oid": "693300000000000000000102"
+  },
+  "name": "AI and Technology Workshop",
+  "description": "An introductory workshop about artificial intelligence.",
+  "category": "Technology",
+  "location": "Computer Lab 2",
+  "start": {
+    "date": "22/01/2027",
+    "time": "14:00"
+  },
+  "end": {
+    "date": "22/01/2027",
+    "time": "17:00"
+  }
+},
+{
+  "_id": {
+    "$oid": "6b144ca3dbd058d324c8a2a1"
+  },
+  "name": "Updated Campus Wellness Workshop",
+  "description": "Updated workshop details",
+  "category": "Wellness",
+  "location": "Seminar Room 2",
+  "start": {
+    "date": "28/01/2027",
+    "time": "10:00"
+  },
+  "end": {
+    "date": "28/01/2027",
+    "time": "12:00"
+  },
+  "__v": 0
+}]

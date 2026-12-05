@@ -1,0 +1,300 @@
+{
+  "info": {
+    "_postman_id": "fd95492d-b3df-46f5-9252-86bbb664a731",
+    "name": "CampusConnect API Collection",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "60079804",
+    "_collection_link": "https://go.postman.co/collection/60079804-fd95492d-b3df-46f5-9252-86bbb664a731?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Get All Events",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/api/events",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "events"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Add Event",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "name",
+              "value": "Campus Wellness Workshop"
+            },
+            {
+              "key": "description",
+              "value": "A wellness workshop for students"
+            },
+            {
+              "key": "category",
+              "value": "Wellness"
+            },
+            {
+              "key": "location",
+              "value": "Seminar Room 1"
+            },
+            {
+              "key": "startDate",
+              "value": "28/01/2027"
+            },
+            {
+              "key": "startTime",
+              "value": "10:00"
+            },
+            {
+              "key": "endDate",
+              "value": "28/01/2027"
+            },
+            {
+              "key": "endTime",
+              "value": "12:00"
+            }
+          ]
+        },
+        "url": {
+          "raw": "http://localhost:3000/api/events",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "events"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Search Events by Category",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/api/events/category/Technology",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "events",
+            "category",
+            "Technology"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Get Event by ID",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/api/events/693300000000000000000101",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "events",
+            "693300000000000000000101"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Update Event by ID",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "name",
+              "value": "Updated Campus Wellness Workshop"
+            },
+            {
+              "key": "description",
+              "value": "Updated workshop details"
+            },
+            {
+              "key": "category",
+              "value": "Wellness"
+            },
+            {
+              "key": "location",
+              "value": "Seminar Room 2"
+            }
+          ]
+        },
+        "url": {
+          "raw": "http://localhost:3000/api/events/6b144ca3dbd058d324c8a2a1",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "events",
+            "6b144ca3dbd058d324c8a2a1"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Delete Event by ID",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": []
+        },
+        "url": {
+          "raw": "http://localhost:3000/api/events/693300000000000000000103",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "events",
+            "693300000000000000000103"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Add Student",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "name",
+              "value": "James Tan"
+            },
+            {
+              "key": "studentId",
+              "value": "S005"
+            },
+            {
+              "key": "email",
+              "value": "james@example.com"
+            },
+            {
+              "key": "course",
+              "value": "Infocomm and Media Engineering"
+            }
+          ]
+        },
+        "url": {
+          "raw": "http://localhost:3000/api/students",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "students"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Register Student for Event",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "studentId",
+              "value": "6b12fce2e4514605e9a9b66a"
+            },
+            {
+              "key": "eventId",
+              "value": "693300000000000000000101"
+            },
+            {
+              "key": "registrationDate",
+              "value": "06/12/2026"
+            },
+            {
+              "key": "status",
+              "value": "Registered"
+            }
+          ]
+        },
+        "url": {
+          "raw": "http://localhost:3000/api/registrations",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "registrations"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Get All Registrations",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/api/registrations",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "registrations"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}

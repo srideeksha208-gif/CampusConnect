@@ -1,0 +1,47 @@
+[{
+  "_id": {
+    "$oid": "693300000000000000000201"
+  },
+  "name": "Alicia Tan",
+  "studentId": "ST001",
+  "email": "alicia@example.com",
+  "course": "Infocomm and Media Engineering"
+},
+{
+  "_id": {
+    "$oid": "693300000000000000000202"
+  },
+  "name": "Daniel Lim",
+  "studentId": "ST002",
+  "email": "daniel@example.com",
+  "course": "Business Management"
+},
+{
+  "_id": {
+    "$oid": "693300000000000000000203"
+  },
+  "name": "Priya Kumar",
+  "studentId": "ST003",
+  "email": "priya@example.com",
+  "course": "Visual Communication"
+},
+{
+  "_id": {
+    "$oid": "6b12fce2e4514605e9a9b66a"
+  },
+  "name": "Sarah Lee",
+  "studentId": "S004",
+  "email": "sarah.lee@email.com",
+  "course": "Diploma in Infocomm & Media Engineering",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b144f82dbd058d324c8a2a2"
+  },
+  "name": "James Tan",
+  "studentId": "S005",
+  "email": "james@example.com",
+  "course": "Infocomm and Media Engineering",
+  "__v": 0
+}]
