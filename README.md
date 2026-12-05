@@ -66,3 +66,25 @@ This API provides a list of public holidays in Singapore.
 CampusConnect will use this API to help organizers check public holidays when planning campus events.
 
 HTTP Method: GET
+
+
+
+## External Node Modules
+
+### 1. PDFKit
+
+Module Link:
+https://www.npmjs.com/package/pdfkit
+
+PDFKit is a Node.js module used to generate PDF documents.
+
+CampusConnect will use PDFKit to generate an event registration confirmation in PDF format. The PDF will contain the student's name, event name, date and location.
+
+### 2. Validator
+
+Module Link:
+https://www.npmjs.com/package/validator
+
+Validator is a Node.js module used to check whether user input is valid.
+
+CampusConnect will use Validator to check student email addresses before saving student details to the database.
