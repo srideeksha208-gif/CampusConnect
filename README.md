@@ -4,16 +4,7 @@
 Name: Sridhar Deeksha
 
 Module Group: L1
-## Project Title
-CampusConnect - Student Event Management System
 
-CampusConnect is a web application that allows students to browse and register for campus events. Event organizers can also create, manage and update events.
-
-## Key Features
-1. Add a new campus event.
-2. View all campus events.
-3. Search events by category.
-4. View event details by ID.
 ## Project Title
 
 CampusConnect - Student Event Management System
@@ -22,26 +13,24 @@ CampusConnect is a web application designed to help students find and register f
 
 ## Key Features
 
-1. Add Event - Organizers can create new campus events with details such as name, description, category, location, date and time.
+1. Add Event - Create new campus events with details such as name, description, category, location, date and time.
 
-2. View All Events - Students can view all available campus events.
+2. View All Events - View all available campus events.
 
-3. Search Events by Category - Students can search for events based on categories such as Sports, Technology and Arts.
+3. Search Events by Category - Search for events based on categories such as Sports, Technology and Arts.
 
-4. View Event by ID - Users can retrieve the details of a specific event.
+4. View Event by ID - Retrieve the details of a specific campus event.
 
-5. Update Event - Organizers can update existing event information.
+5. Update Event - Update existing event information.
 
-6. Delete Event - Organizers can remove events from the system.
+6. Delete Event - Remove events from the system.
 
-7. Register for Event - Students can register for campus events.
+7. Register for Event - Register students for campus events.
 
 ### Additional Features
 
 - Add Student - Add student details to the database.
-- View Registrations - View event registrations together with student and event information.
-
-
+- View Registrations - View event registrations together with student and event information using Mongoose populate.
 
 ## External APIs
 
@@ -67,8 +56,6 @@ CampusConnect will use this API to help organizers check public holidays when pl
 
 HTTP Method: GET
 
-
-
 ## External Node Modules
 
 ### 1. PDFKit
@@ -88,3 +75,53 @@ https://www.npmjs.com/package/validator
 Validator is a Node.js module used to check whether user input is valid.
 
 CampusConnect will use Validator to check student email addresses before saving student details to the database.
+
+## References
+
+### 1. EGL301 Lab Materials
+
+Nanyang Polytechnic - Web API Development
+
+- Lab 3 - Express JS
+- Lab 4 - MongoDB I
+- Lab 5 - MongoDB II
+- Lab 6 - REST API I
+- Lab 7 - REST API II
+- Lab 9 - Mongoose Populate
+
+### 2. Online Documentation
+
+Express JS:
+https://expressjs.com/
+
+Mongoose:
+https://mongoosejs.com/docs/
+
+Postman:
+https://learning.postman.com/docs/
+
+### 3. External APIs
+
+Data.gov.sg - 2-Hour Weather Forecast:
+https://api-open.data.gov.sg/v2/real-time/api/two-hr-forecast
+
+Nager.Date - Public Holidays:
+https://nagerholidays.com/api/v4/Holidays/SG/2027
+
+### 4. External Node Modules
+
+PDFKit:
+https://www.npmjs.com/package/pdfkit
+
+Validator:
+https://www.npmjs.com/package/validator
+
+### 5. API Documentation
+
+CampusConnect API Documentation:
+https://deeksha-sri-s-team.docs.buildwithfern.com
+
+### 6. AI Declaration
+
+ChatGPT (OpenAI) was used to assist with generating ideas for the application,Generating mock data required for the node module,Generating mock schema required for the node module.
+
