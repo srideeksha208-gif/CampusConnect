@@ -40,3 +40,29 @@ CampusConnect is a web application designed to help students find and register f
 
 - Add Student - Add student details to the database.
 - View Registrations - View event registrations together with student and event information.
+
+
+
+## External APIs
+
+### 1. Data.gov.sg - 2-Hour Weather Forecast API
+
+API Link:
+https://api-open.data.gov.sg/v2/real-time/api/two-hr-forecast
+
+This API provides weather forecasts for different areas in Singapore.
+
+CampusConnect will use this API to help students check the weather before attending outdoor campus events, such as sports activities.
+
+HTTP Method: GET
+
+### 2. Nager.Date - Public Holidays API
+
+API Link:
+https://nagerholidays.com/api/v4/Holidays/SG/2027
+
+This API provides a list of public holidays in Singapore.
+
+CampusConnect will use this API to help organizers check public holidays when planning campus events.
+
+HTTP Method: GET
